@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #3a1c71, #2b86c5);
+  color: white;
+}
+
+/* APP CONTAINER */
+.app {
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* INFO BOX */
+.info-box {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  border-radius: 15px;
+  margin: 15px 0;
+  text-align: center;
+}
+
+/* QUIZ OPTIONS */
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* PILLS BUTTON STYLE */
+.pill {
+  padding: 18px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  backdrop-filter: blur(10px);
+}
+
+/* GLASS + COLOR VARIANTS */
+.html {
+  background: rgba(0, 255, 150, 0.25);
+}
+
+.css {
+  background: rgba(0, 180, 255, 0.25);
+}
+
+.js {
+  background: rgba(255, 200, 0, 0.25);
+}
+
+/* HOVER EFFECT */
+.pill:hover {
+  transform: scale(1.05);
+  background: rgba(255,255,255,0.3);
+}
+
+/* QUIZ AREA */
+.quiz, .result, .review {
+  padding: 20px;
+  margin: 20px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.hidden {
+  display: none;
+}
+
+/* OPTIONS */
+button.option {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: white;
+  color: black;
+}
+/* LEADERBOARD */
+.leaderboard {
+  margin-top: 25px;
+  padding: 15px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.leaderboard h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.student {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 8px 0;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  font-weight: bold;
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Play Quiz</h1>
+  </header>
+
+  <!-- INFO BOX -->
+  <div class="info-box">
+    <p>
+      Improve your programming skills<br>
+      Choose category and start quiz<br>
+      10 questions per quiz<br>
+      Get instant result & review
+    </p>
+  </div>
+
+  <!-- QUIZ BUTTONS -->
+  <div class="quiz-options">
+
+    <button class="pill html" onclick="startQuiz('html')">
+      Start HTML Quiz
+    </button>
+
+    <button class="pill css" onclick="startQuiz('css')">
+      Start CSS Quiz
+    </button>
+
+    <button class="pill js" onclick="startQuiz('js')">
+      Start JavaScript Quiz
+    </button>
+
+  </div>
+
+  <!-- 🏆 STUDENT RESULT SECTION -->
+  <div class="leaderboard">
+
+    <h2>Student Results</h2>
+
+    <div class="student">
+      <span>Ali</span>
+      <b>99</b>
+    </div>
+
+    <div class="student">
+      <span>Fahad</span>
+      <b>94</b>
+    </div>
+
+    <div class="student">
+      <span>Imran</span>
+      <b>95</b>
+    </div>
+
+    <div class="student">
+      <span>Ahmed</span>
+      <b>90</b>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- QUIZ AREA -->
+<div id="quizBox" class="quiz hidden">
+  <h2 id="question"></h2>
+  <div id="options"></div>
+  <p class="timer">Time: <span id="time">15</span>s</p>
+</div>
+
+<!-- RESULT -->
+<div id="resultBox" class="result hidden">
+  <h2>Result</h2>
+  <p id="score"></p>
+  <button onclick="reviewQuiz()">Review</button>
+</div>
+
+<!-- REVIEW -->
+<div id="reviewBox" class="review hidden"></div>
+
+<script src="main.js"></script>
+</body>
+</html>
